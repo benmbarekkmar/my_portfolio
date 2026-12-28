@@ -1,0 +1,451 @@
+<div class="flex flex-col w-full relative">
+<!-- Ambient Atmospheric Backdrops -->
+<div class="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-primary-container/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="absolute top-[40%] right-[-10%] w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+<div class="absolute bottom-10 left-[-5%] w-[450px] h-[450px] bg-tertiary-container/10 rounded-full blur-[150px] pointer-events-none -z-10"></div>
+<!-- Primary Page Container -->
+<div class="max-w-7xl mx-auto w-full px-gutter-mobile sm:px-gutter py-space-xl sm:py-space-2xl space-y-space-2xl">
+<!-- 1. PAGE HEADER & TELEMETRY STRIP -->
+<section class="space-y-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high/70 backdrop-blur-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">TRANSMISSION_GATEWAY // PROTOCOL_V4.9</span>
+<span class="text-outline-variant font-label-sm">/</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PORT_OPEN: 443 // ENCRYPTED_SOCKET</span>
+</div>
+<div class="font-code-sm text-code-sm text-outline flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>E2EE_SECURE_TUNNEL_ACTIVE</span>
+</div>
+</div>
+<div class="space-y-space-sm max-w-4xl">
+<h1 class="font-headline-lg sm:font-display text-headline-lg sm:text-display text-on-surface tracking-tight">
+          Initialize Direct <span class="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">Transmission</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+          Whether you are architecting resilient distributed primitives, orchestrating autonomous multi-agent fabrics, or exploring advisory software leadership — establish an encrypted transmission socket below.
+        </p>
+</div>
+<!-- Quick Telemetry HUD Bar -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md p-space-md rounded-xl bg-surface-container-low/90 backdrop-blur-xl shadow-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">RESPONSE LATENCY</span>
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(93,230,255,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface">&lt; 24 Hours</span>
+</div>
+<span class="font-code-sm text-code-sm text-secondary">Fast-track routing</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">SYSTEM AVAILABILITY</span>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Q3 / Q4 2025</span>
+</div>
+<span class="font-code-sm text-code-sm text-tertiary">Advisory &amp; Principal Staff</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">STATION COORDINATES</span>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">San Francisco, CA</span>
+</div>
+<span class="font-code-sm text-code-sm text-outline">UTC-7 // Global Remote</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">DESIRED INTAKE</span>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Async &amp; Direct RFC</span>
+</div>
+<span class="font-code-sm text-code-sm text-primary">Matrix, PGP, Keynote</span>
+</div>
+</div>
+</section>
+<!-- 2. MAIN TWO-COLUMN WORKSPACE -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- LEFT COLUMN: TRANSMISSION CONSOLE (7 COLS) -->
+<section class="lg:col-span-7 rounded-xl bg-surface-container/80 backdrop-blur-2xl p-space-md sm:p-space-xl shadow-2xl relative overflow-hidden">
+<!-- Top decorative cipher bar -->
+<div class="flex flex-wrap items-center justify-between pb-space-md mb-space-lg gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary-fixed-dim animate-ping"></span>
+<span class="font-code-sm text-code-sm text-secondary font-semibold">CIPHER: AES-256-GCM</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">CHANNEL_KEY: 0x8F3A...910B // SHA256_ACTIVE</span>
+</div>
+<form class="space-y-space-lg" id="transmission-form" (submit)="submitTransmission($event)">
+<!-- Identity Fields Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface uppercase" for="transmitter-name">
+                TRANSMITTER_ID <span class="text-secondary">[NAME]</span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest/90 text-on-surface placeholder:text-outline font-code-sm text-code-sm px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-all shadow-inner" id="transmitter-name" name="name" placeholder="Alex Vance" required="" type="text"/>
+</div>
+<span class="block font-code-sm text-[11px] text-outline">Identity or Handle hash</span>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface uppercase" for="return-address">
+                RETURN_ADDRESS <span class="text-secondary">[EMAIL]</span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest/90 text-on-surface placeholder:text-outline font-code-sm text-code-sm px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-all shadow-inner" id="return-address" name="email" placeholder="alex&#64;domain.tld" required="" type="email"/>
+</div>
+<span class="block font-code-sm text-[11px] text-outline">Direct callback endpoint</span>
+</div>
+</div>
+<!-- Transmission Vector Selection -->
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface uppercase">
+              TRANSMISSION_VECTOR <span class="text-secondary">[INQUIRY_TYPE]</span>
+</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs" id="vector-selector">
+<label class="flex items-center gap-space-xs p-space-sm rounded-lg bg-surface-container-lowest/70 hover:bg-surface-container-high/90 cursor-pointer transition-colors group">
+<input checked="" class="accent-secondary focus:ring-0" name="vector" type="radio" value="advisory"/>
+<span class="font-code-sm text-code-sm text-on-surface group-hover:text-secondary transition-colors">Architectural Advisory</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-sm rounded-lg bg-surface-container-lowest/70 hover:bg-surface-container-high/90 cursor-pointer transition-colors group">
+<input class="accent-secondary focus:ring-0" name="vector" type="radio" value="principal"/>
+<span class="font-code-sm text-code-sm text-on-surface group-hover:text-secondary transition-colors">Full-Time Principal / Staff</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-sm rounded-lg bg-surface-container-lowest/70 hover:bg-surface-container-high/90 cursor-pointer transition-colors group">
+<input class="accent-secondary focus:ring-0" name="vector" type="radio" value="keynote"/>
+<span class="font-code-sm text-code-sm text-on-surface group-hover:text-secondary transition-colors">Keynote / Tech Talk</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-sm rounded-lg bg-surface-container-lowest/70 hover:bg-surface-container-high/90 cursor-pointer transition-colors group">
+<input class="accent-secondary focus:ring-0" name="vector" type="radio" value="oss"/>
+<span class="font-code-sm text-code-sm text-on-surface group-hover:text-secondary transition-colors">Open Source Collaboration</span>
+</label>
+</div>
+</div>
+<!-- Urgency & Routing Priority Toggle -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface uppercase">
+                ROUTING_PRIORITY <span class="text-secondary">[SLA]</span>
+</label>
+<span class="font-code-sm text-code-sm text-secondary font-medium">{{ priorityLabel }}</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs bg-surface-container-lowest p-space-xs rounded-lg">
+<button class="priority-btn py-space-xs rounded font-label-sm text-label-sm transition-all" (click)="setPriority('P3')" type="button" [class.bg-surface-container-high]="priority === 'P3'" [class.text-on-surface]="priority === 'P3'" [class.text-on-surface-variant]="priority !== 'P3'" [class.shadow]="priority === 'P3'">
+                P3 // STANDARD
+              </button>
+<button class="priority-btn py-space-xs rounded font-label-sm text-label-sm hover:text-on-surface hover:bg-surface-container-highest transition-all" (click)="setPriority('P2')" type="button" [class.bg-surface-container-high]="priority === 'P2'" [class.text-on-surface]="priority === 'P2'" [class.text-on-surface-variant]="priority !== 'P2'" [class.shadow]="priority === 'P2'">
+                P2 // ELEVATED
+              </button>
+<button class="priority-btn py-space-xs rounded font-label-sm text-label-sm hover:text-on-surface hover:bg-surface-container-highest transition-all" (click)="setPriority('P1')" type="button" [class.bg-surface-container-high]="priority === 'P1'" [class.text-on-surface]="priority === 'P1'" [class.text-on-surface-variant]="priority !== 'P1'" [class.shadow]="priority === 'P1'">
+                P1 // CRITICAL
+              </button>
+</div>
+</div>
+<!-- Message Payload Area -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="block font-label-md text-label-md text-on-surface uppercase" for="payload-data">
+                PAYLOAD_DATA <span class="text-secondary">[MESSAGE_SPECS]</span>
+</label>
+<span class="font-code-sm text-code-sm text-outline">ENC_BUFFER: RAW_TEXT</span>
+</div>
+<textarea class="w-full bg-surface-container-lowest/90 text-on-surface placeholder:text-outline font-code-sm text-code-sm p-space-md rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary transition-all resize-y shadow-inner leading-relaxed" id="payload-data" name="message" placeholder="Outline project parameters, throughput objectives, system architecture goals, or specific timeline constraints..." required="" rows="5"></textarea>
+</div>
+<!-- Cryptographic Checksum Simulated Verification -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest/60 flex items-center justify-between gap-space-sm flex-wrap">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">fingerprint</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">VERIFY_CHECKSUM:</span>
+<span class="font-code-sm text-code-sm text-primary">SHA256 [0x7b2a...validated]</span>
+</div>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container-highest text-secondary uppercase font-semibold">
+              SIGNATURE_OK
+            </span>
+</div>
+<!-- Action Button & Telemetry Output -->
+<div class="pt-space-xs space-y-space-xs">
+<button class="w-full relative group overflow-hidden py-space-md px-space-xl rounded-lg font-headline-sm text-headline-sm text-on-primary bg-gradient-to-r from-primary-container via-primary to-secondary hover:brightness-110 active:scale-[0.99] transition-all shadow-[0_0_30px_rgba(128,131,255,0.35)] hover:shadow-[0_0_40px_rgba(93,230,255,0.6)] flex items-center justify-center gap-space-sm font-semibold tracking-wide" id="submit-packet-btn" type="submit">
+<span class="material-symbols-outlined text-[22px]">send</span>
+<span>{{ submitLabel }}</span>
+</button>
+<div class="flex items-center justify-between font-code-sm text-code-sm text-outline px-space-xs">
+<span class="flex items-center gap-1">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Subsystem Ready</span>
+</span>
+<span>BUFFER LATENCY: 1.4ms</span>
+</div>
+</div>
+<!-- Interactive Success State (Hidden by default) -->
+<div class="p-space-md rounded-lg bg-surface-container-high shadow-xl space-y-space-xs" [class.hidden]="!dispatchOpened">
+<div class="flex items-center gap-space-xs text-secondary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined">task_alt</span>
+<span>EMAIL DRAFT PREPARED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Your email app should open with this message ready. Review the details and send it from your mail client.
+            </p>
+</div>
+</form>
+</section>
+<!-- RIGHT COLUMN: TERMINAL & TELEMETRY NODES (5 COLS) -->
+<section class="lg:col-span-5 space-y-space-lg">
+<!-- 2.1 LIVE INTERACTIVE TERMINAL CONSOLE -->
+<div class="rounded-xl bg-surface-container-lowest shadow-2xl overflow-hidden">
+<!-- Terminal Title Bar -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container-high/90">
+<div class="flex items-center gap-space-xs">
+<div class="w-3 h-3 rounded-full bg-[#ef4444]/90"></div>
+<div class="w-3 h-3 rounded-full bg-[#f59e0b]/90"></div>
+<div class="w-3 h-3 rounded-full bg-[#10b981]/90"></div>
+</div>
+<div class="font-code-sm text-code-sm text-outline font-medium tracking-tight">
+              bash -- terminal/direct-comms-v4.2
+            </div>
+<div class="w-12 text-right">
+<span class="font-label-sm text-label-sm text-secondary">SYS_OK</span>
+</div>
+</div>
+<!-- Terminal Screen -->
+<div class="p-space-md font-code-sm text-code-sm space-y-space-xs leading-relaxed text-on-surface selection:bg-secondary selection:text-on-secondary">
+<div class="text-outline">
+<span class="text-secondary">alex&#64;thorne-arch</span>:<span class="text-primary">~</span>$ comms --status --verbose
+            </div>
+<div class="text-on-surface-variant">
+              [<span class="text-secondary font-semibold">OK</span>] Gateway: <span class="text-on-surface underline">tls://transmission.thorne.dev:8443</span>
+</div>
+<div class="text-on-surface-variant">
+              [<span class="text-secondary font-semibold">OK</span>] Signal strength: <span class="text-secondary font-semibold">99.84% dBm</span> (0% dropped packets)
+            </div>
+<div class="text-on-surface-variant">
+              [<span class="text-secondary font-semibold">OK</span>] PGP Key ID: <span class="text-tertiary">0x8F3A B901 42DE C091</span>
+</div>
+<div class="text-on-surface-variant">
+              [<span class="text-secondary font-semibold">OK</span>] Active ingress: Email, Matrix, LinkedIn, Signal, GitHub
+            </div>
+<div class="pt-space-xs text-outline">
+<span class="text-secondary">alex&#64;thorne-arch</span>:<span class="text-primary">~</span>$ comms --query-schedule
+            </div>
+<div class="text-secondary">
+              &gt; Next architectural whiteboard window: <span class="text-on-surface font-semibold">Thursday 14:00 UTC-7</span>
+</div>
+<div class="text-outline-variant italic">
+              &gt; Type 'send --quick' or dispatch packet from the transmission console.
+            </div>
+<!-- Terminal Cursor -->
+<div class="flex items-center gap-1 pt-space-xs text-secondary">
+<span>alex&#64;thorne-arch:~$</span>
+<span class="inline-block w-2 h-4 bg-secondary animate-pulse"></span>
+</div>
+</div>
+<!-- Terminal Footer Action Bar -->
+<div class="px-space-md py-space-sm bg-surface-container/60 flex items-center justify-between gap-space-xs">
+<button class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm uppercase transition-colors" (click)="copyPGPKey()" type="button">
+<span class="material-symbols-outlined text-[14px] text-secondary">content_copy</span>
+<span>{{ pgpCopyLabel }}</span>
+</button>
+<a class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm uppercase transition-colors" href="#">
+<span class="material-symbols-outlined text-[14px] text-primary">download</span>
+<span>Download (.asc)</span>
+</a>
+</div>
+</div>
+<!-- 2.2 DIRECT NETWORK NODES -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">PERSISTENT NETWORK NODES</span>
+<span class="font-code-sm text-code-sm text-secondary">6 VERIFIED ENDPOINTS</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-space-xs">
+<!-- Node: Email -->
+<div class="group p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">alternate_email</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[15px] text-on-surface font-semibold truncate">alex&#64;thorne.dev</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+<span class="font-code-sm text-code-sm text-outline truncate block">Direct Inbox // High Priority</span>
+</div>
+</div>
+<button class="p-space-xs text-outline-variant hover:text-secondary hover:bg-surface-container-high rounded transition-colors shrink-0" (click)="copyEmail()" [title]="emailCopyLabel" [attr.aria-label]="emailCopyLabel" type="button">
+<span class="material-symbols-outlined text-[18px]">{{ emailCopied ? 'done' : 'content_copy' }}</span>
+</button>
+</div>
+<!-- Node: Signal -->
+<div class="group p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[15px] text-on-surface font-semibold truncate">&#64;alex_thorne.01</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<span class="font-code-sm text-code-sm text-outline truncate block">Signal // E2E Encrypted</span>
+</div>
+</div>
+<a class="p-space-xs text-outline-variant hover:text-primary hover:bg-surface-container-high rounded transition-colors shrink-0" href="#">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</a>
+</div>
+<!-- Node: Matrix -->
+<div class="group p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-tertiary shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[15px] text-on-surface font-semibold truncate">&#64;thorne:matrix.org</span>
+</div>
+<span class="font-code-sm text-code-sm text-outline truncate block">Synapse Mesh // Decentralized</span>
+</div>
+</div>
+<a class="p-space-xs text-outline-variant hover:text-tertiary hover:bg-surface-container-high rounded transition-colors shrink-0" href="#">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</a>
+</div>
+<!-- Node: GitHub -->
+<div class="group p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[15px] text-on-surface font-semibold truncate">github.com/alex-sys</span>
+</div>
+<span class="font-code-sm text-code-sm text-outline truncate block">14.2k+ Git Commits &amp; RFCs</span>
+</div>
+</div>
+<a class="p-space-xs text-outline-variant hover:text-on-surface hover:bg-surface-container-high rounded transition-colors shrink-0" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</a>
+</div>
+<!-- Node: LinkedIn -->
+<div class="group p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[15px] text-on-surface font-semibold truncate">/in/alex-architect</span>
+</div>
+<span class="font-code-sm text-code-sm text-outline truncate block">Verified Principal / Staff</span>
+</div>
+</div>
+<a class="p-space-xs text-outline-variant hover:text-secondary hover:bg-surface-container-high rounded transition-colors shrink-0" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- 2.3 INSTANT CALENDAR SYNC / TECH JAM CARD -->
+<div class="rounded-xl bg-gradient-to-br from-surface-container to-surface-container-high p-space-md shadow-xl relative overflow-hidden space-y-space-md">
+<div class="flex items-start justify-between">
+<div class="space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-xs py-0.5 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>FAST-TRACK DISPATCH</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Architectural Whiteboard (30 min)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Bypass email loops. Reserve a dedicated 30-minute sync to evaluate technical architecture, caching topologies, or advisory scope.
+              </p>
+</div>
+</div>
+<!-- Mock Interactive Slot Picker -->
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">AVAILABLE IMMEDIATE WINDOWS</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs" id="slot-picker">
+<button class="slot-btn text-left p-space-xs px-space-sm rounded-lg hover:bg-surface-container-highest transition-colors font-code-sm text-code-sm text-on-surface" (click)="selectSlot(0)" type="button" [class.bg-surface-container-lowest]="selectedSlot !== 0" [class.bg-surface-container-high]="selectedSlot === 0" [class.ring-1]="selectedSlot === 0" [class.ring-secondary]="selectedSlot === 0">
+<span class="block text-secondary font-semibold">Tomorrow</span>
+<span class="text-outline">10:00 AM PT</span>
+</button>
+<button class="slot-btn text-left p-space-xs px-space-sm rounded-lg hover:bg-surface-container-highest transition-colors font-code-sm text-code-sm text-on-surface" (click)="selectSlot(1)" type="button" [class.bg-surface-container-lowest]="selectedSlot !== 1" [class.bg-surface-container-high]="selectedSlot === 1" [class.ring-1]="selectedSlot === 1" [class.ring-secondary]="selectedSlot === 1">
+<span class="block text-secondary font-semibold">Tomorrow</span>
+<span class="text-outline">02:30 PM PT</span>
+</button>
+<button class="slot-btn text-left p-space-xs px-space-sm rounded-lg hover:bg-surface-container-highest transition-colors font-code-sm text-code-sm text-on-surface" (click)="selectSlot(2)" type="button" [class.bg-surface-container-lowest]="selectedSlot !== 2" [class.bg-surface-container-high]="selectedSlot === 2" [class.ring-1]="selectedSlot === 2" [class.ring-secondary]="selectedSlot === 2">
+<span class="block text-secondary font-semibold">Friday</span>
+<span class="text-outline">11:00 AM PT</span>
+</button>
+</div>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg font-label-md text-label-md text-on-surface bg-surface-container-highest hover:bg-surface-bright transition-colors uppercase tracking-wider font-semibold" type="button" (click)="reserveWhiteboard($event)">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_today</span>
+<span>CALENDAR_SYNC // RESERVE JAM</span>
+</button>
+</div>
+</section>
+</div>
+<!-- 3. BOTTOM SECTION: FAQ & ENGAGEMENT AXIOMS -->
+<section class="space-y-space-lg pt-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block">ENGAGEMENT_PARAMETERS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Transmission Directives &amp; Axioms</h2>
+</div>
+<span class="font-code-sm text-code-sm text-outline">PROTOCOL_RFC_9011 COMPLIANT</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all space-y-space-sm shadow-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">timer</span>
+</div>
+<h3 class="font-headline-sm text-[18px] text-on-surface">Deterministic SLA</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            All validated transmissions receive a cryptographic response within 24 hours. Critical P1 operational flags trigger priority notifications.
+          </p>
+<div class="pt-space-xs">
+<span class="font-code-sm text-code-sm text-secondary">&gt; 99.4% On-time reply</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all space-y-space-sm shadow-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">account_tree</span>
+</div>
+<h3 class="font-headline-sm text-[18px] text-on-surface">High-Impact Advisory</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Engagements span architectural audits, high-throughput caching topologies, distributed agent runtimes, and engineering leadership coaching.
+          </p>
+<div class="pt-space-xs">
+<span class="font-code-sm text-code-sm text-primary">&gt; 2-4 Week Tactical Sprints</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all space-y-space-sm shadow-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[24px]">mic</span>
+</div>
+<h3 class="font-headline-sm text-[18px] text-on-surface">Keynotes &amp; Tech Talks</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Accepting international conference keynotes on distributed consensus, Rust high-concurrency systems, and deep-spec microarchitectures.
+          </p>
+<div class="pt-space-xs">
+<span class="font-code-sm text-code-sm text-tertiary">&gt; Available for H2 2025</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all space-y-space-sm shadow-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed-dim">
+<span class="material-symbols-outlined text-[24px]">public</span>
+</div>
+<h3 class="font-headline-sm text-[18px] text-on-surface">Global Modality</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Based physically in San Francisco, CA. Available for hybrid in-person architectural deep-dives across the SF Bay Area and remote worldwide.
+          </p>
+<div class="pt-space-xs">
+<span class="font-code-sm text-code-sm text-secondary-fixed-dim">&gt; UTC-7 Base Coordinate</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+

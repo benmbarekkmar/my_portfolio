@@ -1,0 +1,180 @@
+<main class="project-details-page symfony-details-page min-h-screen bg-surface pt-20">
+  <div class="relative mx-auto w-full max-w-7xl overflow-hidden px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+    <div class="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-fuchsia-400/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-violet-500/10 blur-3xl"></div>
+
+    <nav class="relative z-10 mb-8 flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant" aria-label="Breadcrumb">
+      <a class="inline-flex items-center gap-2 transition hover:text-fuchsia-200" routerLink="/projects">
+        <span class="material-symbols-outlined text-base">folder_open</span>Back to Projects
+      </a>
+      <span class="text-outline">/</span><span class="text-on-surface">NextGenHR Symfony</span>
+    </nav>
+
+    <section class="relative z-10 grid items-center gap-8 pb-14 lg:grid-cols-2 lg:gap-12 lg:pb-20">
+      <div>
+        <div class="symfony-kicker">
+          <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-200"></span>WEB APPLICATION · TEAM PROJECT
+        </div>
+        <h1 class="mt-4 font-display text-display-mobile leading-tight text-on-surface sm:text-display">NextGenHR: Modern HR Management with Symfony</h1>
+        <p class="mt-5 max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+          The web version of NextGenHR, built as a team project with the Symfony framework: a centralized, intuitive and modular HR solution.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-2">
+          <span class="info-chip"><b>Type:</b> Web Application</span>
+          <span class="info-chip"><b>Framework:</b> Symfony 6.4</span>
+          <span class="info-chip"><b>Team:</b> Team Project</span>
+          <span class="info-chip"><b>Version control:</b> Git</span>
+        </div>
+        <a class="mt-6 inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-primary shadow-[0_0_20px_rgba(192,193,255,0.22)] transition hover:bg-primary-fixed"
+          [href]="repositoryUrl" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" class="h-[18px] w-[18px] fill-current" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          View on GitHub
+        </a>
+      </div>
+
+      <div class="symfony-hero-visual">
+        <div class="symfony-hero-heading"><span class="material-symbols-outlined">hub</span><span>PEOPLE · ROLES · GROWTH</span></div>
+        <div class="symfony-hero-bento" aria-label="Abstract human resources icon constellation">
+          <div class="symfony-bento-tile symfony-tile-users"><span class="material-symbols-outlined">groups</span><b>People</b></div>
+          <div class="symfony-bento-tile symfony-tile-roles"><span class="material-symbols-outlined">admin_panel_settings</span><b>Roles</b></div>
+          <div class="symfony-bento-tile symfony-tile-jobs"><span class="material-symbols-outlined">work</span><b>Careers</b></div>
+          <div class="symfony-bento-tile symfony-tile-contract"><span class="material-symbols-outlined">contract</span><b>Contracts</b></div>
+          <div class="symfony-bento-tile symfony-tile-calendar"><span class="material-symbols-outlined">calendar_month</span><b>Leave</b></div>
+          <div class="symfony-bento-tile symfony-tile-meeting"><span class="material-symbols-outlined">video_call</span><b>Meetings</b></div>
+          <div class="symfony-bento-tile symfony-tile-room"><span class="material-symbols-outlined">meeting_room</span><b>Rooms</b></div>
+          <div class="symfony-bento-tile symfony-tile-skills"><span class="material-symbols-outlined">monitoring</span><b>Skills</b></div>
+          <div class="symfony-bento-tile symfony-tile-learning"><span class="material-symbols-outlined">school</span><b>Learning</b></div>
+        </div>
+        <div class="symfony-hero-footer"><span>MODULAR HR</span><span>SYMFONY 6.4</span></div>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14 rounded-2xl border border-white/5 bg-surface-container-low/75 p-6 shadow-xl backdrop-blur-xl sm:p-8">
+      <div class="section-kicker">01 // OVERVIEW</div>
+      <h2 class="section-title">A centralized HR workspace</h2>
+      <p class="max-w-4xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+        NextGenHR is a web application built on the Symfony framework, dedicated to human resources management. It offers a centralized, intuitive and modular solution for recruitment, leave management, skills and employee management.
+      </p>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">02 // PROBLEMS ADDRESSED</div><h2 class="section-title">Designed around everyday HR needs</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article *ngFor="let problem of problems" class="glass-card symfony-problem-card">
+          <span class="material-symbols-outlined symfony-problem-icon">{{ problem.icon }}</span>
+          <p>{{ problem.text }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">03 // MODULES</div><h2 class="section-title">Six functional modules</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let module of modules" class="symfony-module-card">
+          <div class="mb-4 flex items-center gap-3">
+            <span class="material-symbols-outlined symfony-module-icon">{{ module.icon }}</span>
+            <h3 class="card-title">{{ module.title }}</h3>
+          </div>
+          <ul class="symfony-bullet-list"><li *ngFor="let bullet of module.bullets">{{ bullet }}</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">04 // USER ROLES</div><h2 class="section-title">Access for each part of the team</h2></div>
+      <div class="grid gap-4 md:grid-cols-3">
+        <article *ngFor="let role of roles" class="glass-card symfony-role-card">
+          <span class="material-symbols-outlined symfony-role-icon">{{ role.icon }}</span>
+          <h3 class="card-title mt-4">{{ role.title }}</h3>
+          <p class="card-copy mt-2">{{ role.description }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">05 // TECH STACK</div><h2 class="section-title">Framework and ecosystem</h2></div>
+      <div class="grid gap-4 md:grid-cols-2">
+        <article *ngFor="let group of technologyGroups" class="symfony-tech-card">
+          <h3>{{ group.title }}</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span *ngFor="let technology of group.technologies" class="symfony-tech-tag">{{ technology }}</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">06 // ARCHITECTURE</div><h2 class="section-title">Connected web application layers</h2></div>
+      <div class="symfony-architecture">
+        <div class="symfony-architecture-main">
+          <article class="symfony-architecture-node symfony-users-node">
+            <span class="material-symbols-outlined">groups</span><b>Users</b><small>HR · Employee · Candidate</small>
+          </article>
+          <div class="symfony-architecture-connector"><span>↔</span></div>
+          <article class="symfony-architecture-node symfony-app-node">
+            <span class="material-symbols-outlined">language</span><b>Symfony 6.4 Web App</b>
+            <small>Twig + Stimulus / Turbo UI</small><small>Controllers · Doctrine ORM</small>
+          </article>
+          <div class="symfony-architecture-connector"><span>↔</span></div>
+          <article class="symfony-architecture-node symfony-database-node">
+            <span class="material-symbols-outlined">database</span><b>Database</b>
+          </article>
+        </div>
+        <div class="symfony-side-services">
+          <div *ngFor="let node of architectureSideNodes" class="symfony-side-node">
+            <span class="material-symbols-outlined">{{ node.icon }}</span><b>{{ node.title }}</b><small>{{ node.subtitle }}</small>
+          </div>
+        </div>
+        <p class="mt-6 text-center font-body-sm text-body-sm text-on-surface-variant">Users interact with the Symfony application; its supporting admin, API, authentication and communication services connect to the app.</p>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">07 // TEAM</div><h2 class="section-title">A collaborative web project</h2></div>
+      <article class="glass-card">
+        <div class="mb-3 font-label-sm text-label-sm uppercase tracking-wider text-outline">Team members</div>
+        <ul class="flex flex-wrap gap-2">
+          <li *ngFor="let member of teamMembers" class="inline-flex items-center gap-2 rounded-full border border-fuchsia-300/10 bg-surface-container-high/60 px-3 py-2 font-code-sm text-code-sm text-on-surface-variant">
+            <span class="material-symbols-outlined text-base text-fuchsia-200">person</span>
+            {{ member.name }}
+            <span *ngIf="member.isCurrentUser" class="rounded-full bg-fuchsia-300/10 px-2 py-0.5 font-label-sm text-label-sm text-fuchsia-200">Me</span>
+          </li>
+        </ul>
+        <div class="mt-6 flex flex-wrap gap-2 border-t border-white/5 pt-5">
+          <span class="stat-chip">6 Functional Modules</span><span class="stat-chip">3 User Roles</span><span class="stat-chip">Team Project</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="symfony-related-banner">
+        <div class="flex items-start gap-4">
+          <span class="material-symbols-outlined symfony-related-icon">desktop_windows</span>
+          <div><div class="section-kicker">RELATED PROJECT</div><h2 class="card-title">Also see: NextGenHR (Java desktop version)</h2></div>
+        </div>
+        <a class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border border-fuchsia-200/15 bg-surface-container-high/60 px-4 py-3 font-label-md text-label-md uppercase tracking-wider text-fuchsia-100 transition hover:border-fuchsia-200/35 hover:bg-surface-container-high"
+          routerLink="/projects/nextgenhr">View Java version<span class="material-symbols-outlined text-lg">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">08 // WHAT I LEARNED</div><h2 class="section-title">Skills developed through the project</h2></div>
+      <div class="glass-card"><ul class="learning-list">
+        <li *ngFor="let lesson of lessons"><span class="material-symbols-outlined">check_circle</span>{{ lesson }}</li>
+      </ul></div>
+    </section>
+
+    <section class="relative z-10 flex flex-col gap-5 border-t border-white/5 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-fuchsia-200/30 hover:text-fuchsia-100" routerLink="/projects">
+        <span class="material-symbols-outlined text-lg">arrow_back</span>Back to Projects
+      </a>
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-cyan-200/30 hover:text-cyan-100" routerLink="/projects/adaptive-learning">
+        Next Project<span class="material-symbols-outlined text-lg">arrow_forward</span>
+      </a>
+      <div class="flex flex-wrap justify-center gap-2 sm:justify-end">
+        <span *ngFor="let technology of technologies" class="symfony-tech-tag">{{ technology }}</span>
+      </div>
+    </section>
+  </div>
+</main>

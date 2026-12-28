@@ -1,0 +1,170 @@
+<main class="project-details-page textile-cycle-page min-h-screen bg-surface pt-20">
+  <div class="relative mx-auto w-full max-w-7xl overflow-hidden px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+    <div class="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-cyan-400/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-primary/10 blur-3xl"></div>
+
+    <nav class="relative z-10 mb-8 flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant" aria-label="Breadcrumb">
+      <a class="inline-flex items-center gap-2 transition hover:text-cyan-200" routerLink="/projects">
+        <span class="material-symbols-outlined text-base">folder_open</span>Back to Projects
+      </a>
+      <span class="text-outline">/</span><span class="text-on-surface">TexTileCycle</span>
+    </nav>
+
+    <section class="relative z-10 grid items-center gap-8 pb-14 lg:grid-cols-2 lg:gap-12 lg:pb-20">
+      <div>
+        <div class="textile-kicker"><span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span>CIRCULAR ECONOMY · TEAM PROJECT</div>
+        <h1 class="mt-4 font-display text-display-mobile leading-tight text-on-surface sm:text-display">TexTileCycle: Textile Valorization Platform</h1>
+        <p class="mt-5 max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+          A web platform for managing and valorizing textiles within a circular economy approach.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-2">
+          <span class="info-chip"><b>Type:</b> Web Application</span>
+          <span class="info-chip"><b>Framework:</b> Laravel 12</span>
+          <span class="info-chip"><b>Templates:</b> Blade</span>
+          <span class="info-chip"><b>Team:</b> Team Project</span>
+        </div>
+      </div>
+
+      <div class="textile-hero-visual" aria-label="TexTileCycle project screenshots">
+        <div class="textile-hero-glow"></div>
+        <div class="browser-frame textile-hero-main">
+          <div class="browser-toolbar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">textilecycle / home</span><span class="material-symbols-outlined">lock</span></div>
+          <img src="images/textile-cycle/home.png" alt="TexTileCycle home page" />
+        </div>
+        <div class="browser-frame textile-hero-float textile-hero-catalogue">
+          <div class="browser-toolbar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">clothing / catalogue</span><span class="material-symbols-outlined">lock</span></div>
+          <img src="images/textile-cycle/clothing-catalogue.png" alt="TexTileCycle clothing catalogue" />
+        </div>
+        <div class="browser-frame textile-hero-float textile-hero-workshops">
+          <div class="browser-toolbar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">services / workshops</span><span class="material-symbols-outlined">lock</span></div>
+          <img src="images/textile-cycle/workshops.png" alt="TexTileCycle workshops" />
+        </div>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14 rounded-2xl border border-white/5 bg-surface-container-low/75 p-6 shadow-xl backdrop-blur-xl sm:p-8">
+      <div class="section-kicker">01 // OVERVIEW</div>
+      <h2 class="section-title">A circular approach to textiles</h2>
+      <p class="max-w-4xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+        TexTileCycle is a web platform for the management and valorization of textiles within a circular economy approach. It supports the reuse of clothing, the management of donations, and the booking of repair and transformation services.
+      </p>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">02 // CORE FUNCTIONS</div><h2 class="section-title">Keeping textiles in circulation</h2></div>
+      <div class="grid gap-4 md:grid-cols-3">
+        <article *ngFor="let feature of features" class="textile-feature-card">
+          <span class="material-symbols-outlined textile-feature-icon">{{ feature.icon }}</span>
+          <div><h3 class="card-title">{{ feature.title }}</h3><p class="mt-2 font-body-sm text-body-sm leading-relaxed text-on-surface-variant">{{ feature.description }}</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">03 // TECHNICAL HIGHLIGHTS</div><h2 class="section-title">Application foundations</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let highlight of highlights" class="textile-highlight-card">
+          <span class="material-symbols-outlined">{{ highlight.icon }}</span><h3>{{ highlight.title }}</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">04 // TECH STACK</div><h2 class="section-title">Application technologies</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article *ngFor="let group of technologyGroups" class="textile-stack-card">
+          <h3>{{ group.title }}</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span *ngFor="let technology of group.technologies" class="project-tag">{{ technology }}</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">05 // ARCHITECTURE</div><h2 class="section-title">Laravel MVC web architecture</h2></div>
+      <div class="textile-architecture">
+        <div class="textile-architecture-flow">
+          <article class="textile-architecture-node">
+            <span class="material-symbols-outlined">groups</span><b>Users</b>
+          </article>
+          <div class="textile-architecture-connector" aria-label="Two-way connection"><span>↔</span></div>
+          <article class="textile-architecture-node textile-app-node">
+            <span class="material-symbols-outlined">web</span><b>Laravel 12 Web App</b>
+            <small>Routes → Controllers → Models → Blade Views</small>
+          </article>
+          <div class="textile-architecture-connector" aria-label="Two-way connection"><span>↔</span></div>
+          <article class="textile-architecture-node">
+            <span class="material-symbols-outlined">database</span><b>Database</b>
+          </article>
+        </div>
+        <div class="textile-ai-branch">
+          <span class="textile-ai-line" aria-hidden="true"></span>
+          <span class="textile-ai-arrow" aria-hidden="true">↓</span>
+          <article class="textile-architecture-node textile-ai-node">
+            <span class="material-symbols-outlined">auto_awesome</span><b>Gemini API</b>
+          </article>
+        </div>
+        <p class="mt-6 text-center font-body-sm text-body-sm text-on-surface-variant">
+          Laravel MVC web architecture with Blade views, entity relationships, Factories and Seeders.
+        </p>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">06 // MY ROLE &amp; PROCESS</div><h2 class="section-title">Contributing as a team member</h2></div>
+      <article class="textile-role-card">
+        <div class="font-label-sm text-label-sm uppercase tracking-wider text-outline">My role</div>
+        <h3 class="mt-2 font-headline-md text-headline-md text-on-surface">Team member</h3>
+        <p class="mt-3 max-w-3xl border-l-2 border-cyan-300/50 pl-3 font-body-md text-body-md text-on-surface-variant">Add your specific contribution here</p>
+        <div class="mt-5">
+          <div class="mb-3 font-label-sm text-label-sm uppercase tracking-wider text-outline">Team members</div>
+          <ul class="flex flex-wrap gap-2">
+            <li *ngFor="let member of teamMembers" class="textile-team-member">
+              <span class="material-symbols-outlined">person</span>
+              {{ member }}
+              <span *ngIf="member === 'Kmar Ben Mbarek'" class="textile-me-tag">Me</span>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-2 border-t border-white/5 pt-5">
+          <span class="textile-stat-chip">3 Core Functions</span>
+          <span class="textile-stat-chip">Laravel 12</span>
+          <span class="textile-stat-chip">Team Project</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">07 // SCREENSHOTS</div><h2 class="section-title">TexTileCycle screens</h2><p class="font-body-sm text-body-sm text-on-surface-variant">Project captures displayed in browser frames.</p></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let screen of galleryScreens" class="textile-gallery-item">
+          <div class="browser-frame textile-gallery-browser">
+            <div class="browser-toolbar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">{{ screen.title | lowercase }}</span><span class="material-symbols-outlined">lock</span></div>
+            <img [src]="screen.image" [alt]="'TexTileCycle ' + screen.title + ' screenshot'" loading="lazy" decoding="async" />
+          </div>
+          <h3 class="mt-3 text-center font-label-md text-label-md text-on-surface-variant">{{ screen.title }}</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">08 // WHAT I LEARNED</div><h2 class="section-title">Skills developed through the project</h2></div>
+      <div class="glass-card"><ul class="learning-list textile-learning-list">
+        <li *ngFor="let lesson of lessons"><span class="material-symbols-outlined">check_circle</span>{{ lesson }}</li>
+      </ul></div>
+    </section>
+
+    <section class="relative z-10 flex flex-col gap-5 border-t border-white/5 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-cyan-200/30 hover:text-cyan-100" routerLink="/projects">
+        <span class="material-symbols-outlined text-lg">arrow_back</span>Back to Projects
+      </a>
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-cyan-200/30 hover:text-cyan-100" routerLink="/projects/comunik">
+        Next Project<span class="material-symbols-outlined text-lg">arrow_forward</span>
+      </a>
+      <div class="flex flex-wrap justify-center gap-2 sm:justify-end">
+        <span *ngFor="let technology of technologies" class="project-tag">{{ technology }}</span>
+      </div>
+    </section>
+  </div>
+</main>

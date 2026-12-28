@@ -1,0 +1,221 @@
+<main class="project-details-page next-step-page min-h-screen bg-surface pt-20">
+  <div class="relative mx-auto w-full max-w-7xl overflow-hidden px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+    <div class="pointer-events-none absolute -left-24 top-10 h-96 w-96 rounded-full bg-blue-600/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-amber-500/10 blur-3xl"></div>
+
+    <nav class="relative z-10 mb-8 flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant" aria-label="Breadcrumb">
+      <a class="inline-flex items-center gap-2 transition hover:text-amber-200" routerLink="/projects">
+        <span class="material-symbols-outlined text-base">folder_open</span>Back to Projects
+      </a>
+      <span class="text-outline">/</span><span class="text-on-surface">Next Step</span>
+    </nav>
+
+    <section class="relative z-10 grid items-center gap-8 pb-14 lg:grid-cols-2 lg:gap-12 lg:pb-20">
+      <div>
+        <div class="next-step-kicker"><span class="h-1.5 w-1.5 rounded-full bg-amber-200"></span>INTERNSHIP PROJECT · CLOUD BILLING</div>
+        <h1 class="mt-4 font-display text-display-mobile leading-tight text-on-surface sm:text-display">Next Step: Cloud Billing Management Platform</h1>
+        <p class="mt-5 max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+          Automate. Control. Invoice. A centralized platform to manage cloud projects, financial offers and monthly billing.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-2">
+          <span class="info-chip"><b>Type:</b> Web Application</span>
+          <span class="info-chip"><b>Context:</b> Summer Internship at NextStep IT</span>
+          <span class="info-chip"><b>Period:</b> Jul — Sep 2026</span>
+          <span class="info-chip"><b>Architecture:</b> Angular + NestJS</span>
+        </div>
+        <a class="mt-6 inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-primary shadow-[0_0_20px_rgba(192,193,255,0.22)] transition hover:bg-primary-fixed"
+          [href]="repositoryUrl" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" class="h-[18px] w-[18px] fill-current" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          View on GitHub
+        </a>
+      </div>
+
+      <div class="next-step-hero-visual" aria-label="Abstract cloud billing management visual">
+        <div class="next-step-hero-glow"></div>
+        <div class="next-step-hero-heading"><span class="material-symbols-outlined">cloud</span>NEXT STEP // BILLING CONTROL</div>
+        <div class="next-step-hero-bento">
+          <article *ngFor="let item of heroItems" class="next-step-bento-tile">
+            <span class="material-symbols-outlined">{{ item.icon }}</span>
+            <b>{{ item.title }}</b>
+            <small>{{ item.description }}</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14 rounded-2xl border border-white/5 bg-surface-container-low/75 p-6 shadow-xl backdrop-blur-xl sm:p-8">
+      <div class="section-kicker">01 // OVERVIEW</div>
+      <h2 class="section-title">Automated cloud billing from offer to archive</h2>
+      <p class="max-w-4xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+        Next Step automates the process that goes from importing a financial offer to generating and archiving monthly invoices. It centralizes companies, their projects (SO), the cloud resources consumed and the history of offers and invoices. The application is organized into two independent apps: a NestJS API and an Angular interface.
+      </p>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">02 // CONTEXT &amp; OBJECTIVES</div><h2 class="section-title">Why the platform is needed</h2></div>
+      <div class="grid gap-4 md:grid-cols-2">
+        <article class="next-step-glass-card">
+          <span class="material-symbols-outlined next-step-card-icon">error_outline</span>
+          <h3 class="mt-4 card-title">Problem</h3>
+          <p class="mt-2 card-copy">Monthly cloud billing often relies on manual reconciliation between commercial offers and real consumption. This is time-consuming, increases the risk of errors and makes contract changes hard to track.</p>
+        </article>
+        <article class="next-step-glass-card">
+          <span class="material-symbols-outlined next-step-card-icon">task_alt</span>
+          <h3 class="mt-4 card-title">Objectives</h3>
+          <ul class="next-step-checklist mt-3">
+            <li>Centralize companies, projects and users</li>
+            <li>Automatically analyze Excel or PDF financial offers</li>
+            <li>Generate billable items from the active offer</li>
+            <li>Compute monthly amounts from real consumption</li>
+            <li>Keep traceability of offer versions and changes</li>
+            <li>Validate, archive and download invoices</li>
+            <li>Provide individual billing per SO and consolidated billing per company</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">03 // BILLING WORKFLOW</div><h2 class="section-title">From setup to archived invoice</h2></div>
+      <div class="next-step-workflow">
+        <article *ngFor="let step of workflow; let i = index" class="next-step-step">
+          <div class="next-step-step-number">{{ i + 1 }}</div>
+          <p>{{ step }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">04 // KEY FEATURES</div><h2 class="section-title">Complete cloud billing management</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let feature of features" class="next-step-feature-card">
+          <span class="material-symbols-outlined next-step-feature-icon">{{ feature.icon }}</span>
+          <div><h3 class="card-title">{{ feature.title }}</h3><p class="mt-1 card-copy">{{ feature.description }}</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">05 // BUSINESS RULES</div><h2 class="section-title">Rules protecting billing history</h2></div>
+      <article class="next-step-glass-card next-step-rules-card">
+        <ul class="next-step-checklist">
+          <li *ngFor="let rule of businessRules">{{ rule }}</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">06 // USER ROLES</div><h2 class="section-title">Permissions for each role</h2></div>
+      <div class="grid gap-4 md:grid-cols-2">
+        <article class="next-step-role-card">
+          <span class="material-symbols-outlined next-step-role-icon">admin_panel_settings</span>
+          <h3 class="mt-4 card-title">Administrator</h3>
+          <p class="mt-2 card-copy">Manages users and roles, creates or edits companies and projects, consults the audit log and can unlock a validated invoice.</p>
+        </article>
+        <article class="next-step-role-card">
+          <span class="material-symbols-outlined next-step-role-icon">manage_accounts</span>
+          <h3 class="mt-4 card-title">Consultant</h3>
+          <p class="mt-2 card-copy">Consults authorized companies and projects, imports offers, enters consumption, checks anomalies and validates invoices.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <article class="next-step-security-card">
+        <div class="next-step-security-icon"><span class="material-symbols-outlined">verified_user</span></div>
+        <div>
+          <div class="section-kicker">07 // AUTHENTICATION &amp; SECURITY</div>
+          <h2 class="section-title">Secure access and authorization</h2>
+          <ul class="next-step-security-list">
+            <li *ngFor="let item of securityItems">{{ item }}</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">08 // TECH STACK</div><h2 class="section-title">Application technologies</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let group of technologyGroups" class="next-step-stack-card">
+          <h3>{{ group.title }}</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span *ngFor="let technology of group.technologies" class="project-tag next-step-tech-tag">{{ technology }}</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">09 // ARCHITECTURE</div><h2 class="section-title">Angular and NestJS monorepo architecture</h2></div>
+      <div class="next-step-architecture">
+        <div class="next-step-architecture-main">
+          <article class="next-step-architecture-node">
+            <span class="material-symbols-outlined">web</span><b>Angular 18 + SSR</b><small>Frontend</small>
+          </article>
+          <div class="next-step-connector"><span>↔</span><b>REST API<br />JWT cookie</b></div>
+          <article class="next-step-architecture-node next-step-api-node">
+            <span class="material-symbols-outlined">account_tree</span><b>NestJS 11 API</b><small>Backend</small>
+          </article>
+          <div class="next-step-connector"><span>↔</span><b>Mongoose</b></div>
+          <article class="next-step-architecture-node">
+            <span class="material-symbols-outlined">database</span><b>MongoDB</b><small>Database</small>
+          </article>
+        </div>
+        <div class="next-step-module-chips" aria-label="NestJS modules">
+          <span *ngFor="let module of architectureModules">{{ module }}</span>
+        </div>
+        <div class="next-step-side-services">
+          <article class="next-step-architecture-node"><span class="material-symbols-outlined">picture_as_pdf</span><b>PDF / Excel export</b></article>
+          <article class="next-step-architecture-node"><span class="material-symbols-outlined">mail</span><b>Email service</b></article>
+          <article class="next-step-architecture-node"><span class="material-symbols-outlined">verified</span><b>Google OAuth + WebAuthn</b></article>
+        </div>
+        <p class="next-step-architecture-caption">Two independent applications in a lightweight monorepo: an Angular interface and a NestJS REST API backed by MongoDB.</p>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">10 // MY ROLE &amp; PROCESS</div><h2 class="section-title">Full stack internship delivery</h2></div>
+      <article class="next-step-glass-card">
+        <div class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Role</div>
+        <h3 class="mt-2 font-headline-md text-headline-md text-on-surface">Full Stack Developer Intern</h3>
+        <p class="mt-3 card-copy">Developed the platform during my summer internship at NextStep IT, using Angular, NestJS and MongoDB.</p>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span *ngFor="let module of deliveredModules" class="next-step-stat-chip">{{ module }}</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">11 // WHAT I LEARNED</div><h2 class="section-title">Skills developed during the internship</h2></div>
+      <div class="glass-card">
+        <ul class="learning-list next-step-learning-list">
+          <li *ngFor="let lesson of lessons"><span class="material-symbols-outlined">check_circle</span>{{ lesson }}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <article class="next-step-related-card">
+        <div>
+          <div class="section-kicker">12 // RELATED LINKS</div>
+          <h2 class="mt-2 font-headline-md text-headline-md text-on-surface">Also see: Experience at NextStep IT</h2>
+        </div>
+        <a class="inline-flex items-center gap-2 rounded-lg border border-amber-200/20 bg-surface-container-high/60 px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-amber-200/40 hover:text-amber-100" routerLink="/experience">
+          View Experience<span class="material-symbols-outlined text-lg">arrow_forward</span>
+        </a>
+      </article>
+    </section>
+
+    <section class="relative z-10 flex flex-col gap-5 border-t border-white/5 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-amber-200/30 hover:text-amber-100" routerLink="/projects">
+        <span class="material-symbols-outlined text-lg">arrow_back</span>Back to Projects
+      </a>
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-amber-200/30 hover:text-amber-100" routerLink="/projects/comunik">
+        Next Project<span class="material-symbols-outlined text-lg">arrow_forward</span>
+      </a>
+      <div class="flex flex-wrap justify-center gap-2 sm:justify-end">
+        <span *ngFor="let technology of technologies" class="project-tag next-step-tech-tag">{{ technology }}</span>
+      </div>
+    </section>
+  </div>
+</main>

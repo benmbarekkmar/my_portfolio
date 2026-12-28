@@ -1,0 +1,101 @@
+<main class="home-page min-h-screen bg-surface pt-20">
+  <section class="home-hero relative mx-auto min-h-[calc(100vh-5rem)] w-full max-w-[90rem] overflow-hidden px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+    <div class="home-grid pointer-events-none absolute inset-0"></div>
+    <div class="home-glow home-glow-left pointer-events-none absolute"></div>
+    <div class="home-glow home-glow-right pointer-events-none absolute"></div>
+
+    <div class="relative z-10 grid min-h-[calc(100vh-9rem)] items-center gap-8 lg:grid-cols-[minmax(0,.92fr)_minmax(32rem,1.08fr)]">
+      <div class="home-copy order-2 flex flex-col items-start lg:order-1">
+        <div class="opportunity-badge">
+          <span class="opportunity-dot"></span>
+          OPEN TO OPPORTUNITIES
+        </div>
+
+        <h1 class="hero-heading mt-4">
+          {{ typedHeading }}<span class="typing-caret" aria-hidden="true"></span>
+        </h1>
+
+        <p class="hero-tagline mt-5 max-w-xl">
+          I build full-stack web and mobile applications, and I'm learning AI Engineering with LLMs and RAG.
+        </p>
+
+        <div class="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+          <a class="hero-primary-button" routerLink="/projects">
+            Explore Projects
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+          <a class="hero-secondary-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kmarb.mbarek%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Compose an email to kmarb.mbarek@gmail.com in Gmail">
+            Contact Me
+            <span class="material-symbols-outlined">mail</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="orbit-stage order-1 lg:order-2" aria-label="Developer constellation">
+        <div class="orbit-halo"></div>
+        <div class="orbit-ring orbit-ring-one"></div>
+        <div class="orbit-ring orbit-ring-two"></div>
+
+        <svg class="constellation-lines" viewBox="0 0 700 700" aria-hidden="true">
+          <path d="M350 350 L128 132" />
+          <path d="M350 350 L572 150" />
+          <path d="M350 350 L610 350" />
+          <path d="M350 350 L548 555" />
+          <path d="M350 350 L145 515" />
+          <path d="M350 350 L90 330" />
+        </svg>
+
+        <div class="orbit-icon orbit-laptop" data-tooltip="Laptop">
+          <span class="material-symbols-outlined">laptop_mac</span>
+        </div>
+        <div class="orbit-icon orbit-github" data-tooltip="GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        </div>
+        <div class="orbit-icon orbit-books" data-tooltip="Learning">
+          <span class="material-symbols-outlined">menu_book</span>
+        </div>
+        <div class="orbit-icon orbit-code" data-tooltip="Code"><span>&lt;/&gt;</span></div>
+        <div class="orbit-icon orbit-terminal" data-tooltip="Terminal"><span>&gt;_</span></div>
+        <div class="orbit-icon orbit-database" data-tooltip="Database">
+          <span class="material-symbols-outlined">database</span>
+        </div>
+        <div class="orbit-icon orbit-cloud" data-tooltip="Cloud">
+          <span class="material-symbols-outlined">cloud</span>
+        </div>
+        <div class="orbit-icon orbit-settings" data-tooltip="Settings">
+          <span class="material-symbols-outlined">settings</span>
+        </div>
+        <div class="orbit-icon orbit-bug" data-tooltip="Debug">
+          <span class="material-symbols-outlined">bug_report</span>
+        </div>
+        <div class="orbit-icon orbit-git" data-tooltip="Git">
+          <span class="material-symbols-outlined">account_tree</span>
+        </div>
+        <div class="orbit-icon orbit-api" data-tooltip="API">
+          <span class="material-symbols-outlined">hub</span>
+        </div>
+        <div class="orbit-icon orbit-ai" data-tooltip="AI Engineering">
+          <span class="material-symbols-outlined">psychology</span>
+        </div>
+        <div class="orbit-icon orbit-coffee" data-tooltip="Coffee">
+          <span class="material-symbols-outlined">coffee</span>
+        </div>
+        <div class="orbit-icon orbit-bulb" data-tooltip="Ideas">
+          <span class="material-symbols-outlined">lightbulb</span>
+        </div>
+        <div class="orbit-icon orbit-mobile" data-tooltip="Mobile">
+          <span class="material-symbols-outlined">phone_iphone</span>
+        </div>
+        <div class="orbit-icon orbit-lock" data-tooltip="Security">
+          <span class="material-symbols-outlined">lock</span>
+        </div>
+
+        <div class="character-wrap">
+          <div class="character-glow"></div>
+          <img src="images/home/curly-girl-character.png" alt="Illustration of Kmar Ben Mbarek" />
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

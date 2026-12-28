@@ -1,0 +1,19 @@
+.textile-cycle-page .section-kicker,
+.textile-cycle-page .info-chip b,
+.textile-cycle-page .learning-list .material-symbols-outlined { color: #5de6ff; }
+.textile-cycle-page .project-tech { border-color: rgba(93,230,255,.2); color: #9ceeff; }
+.textile-cycle-page .glass-card:hover { border-color: rgba(93,230,255,.2); }
+.textile-kicker,.textile-cycle-project-badge {
+  display: inline-flex; align-items: center; gap: .55rem; border: 1px solid rgba(93,230,255,.2);
+  border-radius: 999px; background: rgba(93,230,255,.08); padding: .42rem .75rem; color: #9ceeff;
+  font: 600 .64rem "JetBrains Mono",monospace; letter-spacing: .1em;
+}
+.textile-cycle-cover,.textile-hero-visual,.textile-architecture {
+  position: relative; overflow: hidden; border: 1px solid rgba(93,230,255,.12); border-radius: 1.25rem;
+  background-color: #10131d;
+  background-image: linear-gradient(rgba(93,230,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(93,230,255,.035) 1px,transparent 1px),radial-gradient(ellipse at 25% 35%,rgba(93,230,255,.12),transparent 56%),radial-gradient(ellipse at 82% 68%,rgba(192,193,255,.12),transparent 55%);
+  background-size: 24px 24px,24px 24px,auto,auto;
+}
+.textile-cycle-cover-browser { z-index: 1; box-shadow: 0 15px 40px rgba(0,0,0,.28),0 0 22px rgba(93,230,255,.10); }
+.textile-cycle-project-card:hover .textile-cycle-cover-browser { transform: perspective(1000px) rotateX(0) translateY(-2px); box-shadow: 0 20px 46px rgba(0,0,0,.32),0 0 32px rgba(93,230,255,.18); }
+.textile-gallery-browser>img { display: block; width: 100%; aspect-ratio: 1.8; object-fit: contain; object-position: top center; background: #f8fafc; }

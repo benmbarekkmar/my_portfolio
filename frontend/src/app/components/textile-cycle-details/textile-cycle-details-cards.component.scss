@@ -1,0 +1,25 @@
+.textile-feature-card,.textile-highlight-card,.textile-stack-card,.textile-role-card {
+  border: 1px solid rgba(255,255,255,.055); border-radius: 1rem; background: rgba(23,27,39,.84);
+  box-shadow: 0 14px 40px rgba(0,0,0,.13); transition: transform .24s ease,border-color .24s ease,background .24s ease;
+}
+.textile-feature-card { display: flex; min-height: 9rem; gap: 1rem; padding: 1.2rem; }
+.textile-feature-card:hover,.textile-highlight-card:hover,.textile-stack-card:hover { transform: translateY(-3px); border-color: rgba(93,230,255,.22); background: rgba(23,27,39,.95); }
+.textile-feature-icon { display: grid; width: 2.7rem; height: 2.7rem; flex: 0 0 auto; place-items: center; border: 1px solid rgba(93,230,255,.18); border-radius: .85rem; background: rgba(93,230,255,.07); color: #5de6ff; font-size: 1.45rem; box-shadow: 0 0 18px rgba(93,230,255,.08); }
+.textile-highlight-card { display: flex; min-height: 6rem; align-items: center; gap: .85rem; padding: 1rem; }
+.textile-highlight-card>.material-symbols-outlined { color: #5de6ff; font-size: 1.4rem; filter: drop-shadow(0 0 8px rgba(93,230,255,.28)); }
+.textile-highlight-card h3,.textile-stack-card h3 { color: #e4e6f3; font: 600 .92rem/1.4 "Space Grotesk",sans-serif; }
+.textile-stack-card { min-height: 7rem; padding: 1.2rem; }
+.textile-tech-tag,.textile-stat-chip { border-radius: .45rem; background: rgba(49,52,65,.78); }
+.textile-role-card { padding: clamp(1.2rem,3vw,1.8rem); }
+.textile-team-member { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid rgba(93,230,255,.12); border-radius: 999px; background: rgba(49,52,65,.60); padding: .42rem .65rem; color: #cfd4e6; font: 500 .78rem/1.4 "JetBrains Mono",monospace; }
+.textile-team-member>.material-symbols-outlined { color: #5de6ff; font-size: 1rem; }
+.textile-me-tag { border-radius: 999px; background: rgba(93,230,255,.10); padding: .12rem .45rem; color: #9ceeff; font: 600 .65rem/1.4 "Space Grotesk",sans-serif; }
+.textile-gallery-item { min-width: 0; }
+.textile-gallery-browser { border-color: rgba(93,230,255,.14); box-shadow: 0 14px 38px rgba(0,0,0,.25),0 0 18px rgba(93,230,255,.06); }
+.textile-learning-list { grid-template-columns: 1fr; }
+@media (min-width: 640px) {
+  .textile-feature-card,.textile-highlight-card,.textile-stack-card { padding: 1.35rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .textile-feature-card,.textile-highlight-card,.textile-stack-card { transition: none; }
+}

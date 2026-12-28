@@ -1,0 +1,107 @@
+<main class="skills-page">
+  <div class="skills-backdrop" aria-hidden="true">
+    <span class="skills-glow skills-glow-cyan"></span>
+    <span class="skills-glow skills-glow-violet"></span>
+    <span class="skills-grid"></span>
+  </div>
+
+  <div class="skills-shell">
+    <section class="skills-hero">
+      <div class="skills-hero-copy">
+        <div class="skills-eyebrow"><span></span>SKILLS OVERVIEW <i>//</i> PORTFOLIO</div>
+        <h1>Technologies for turning ideas into <em>real projects.</em></h1>
+        <p>My skills span full-stack web, mobile and emerging AI applications. Explore the tools I use, grouped by the work they support.</p>
+      </div>
+
+      <div class="skills-hero-symbol" role="img" aria-label="Software development">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 6 3 12l6 6M15 6l6 6-6 6"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="skills-section" aria-labelledby="technical-skills-title">
+      <div class="skills-section-heading">
+        <div>
+          <span class="skills-kicker">01 <i>//</i> TECHNICAL SKILLS</span>
+          <h2 id="technical-skills-title">Explore my toolkit</h2>
+        </div>
+        <p>Languages, frameworks and tools organized by domain.</p>
+      </div>
+
+      <div class="skills-category-grid">
+        <article *ngFor="let category of categories; let index = index" class="skills-category-card">
+          <div class="skills-category-topline">
+            <div class="skills-category-icon">
+              <span class="material-symbols-outlined">{{ category.icon }}</span>
+            </div>
+            <span class="skills-category-index">DOMAIN_{{ index + 1 | number:'2.0' }}</span>
+          </div>
+          <div class="skills-category-copy">
+            <h3>{{ category.title }}</h3>
+            <p>{{ category.description }}</p>
+          </div>
+          <div class="skills-tag-list">
+            <span *ngFor="let technology of category.technologies">{{ technology }}</span>
+          </div>
+          <div class="skills-category-detail">
+            <span><i></i>{{ category.detailLabel }}</span>
+            <strong>{{ category.detail }}</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills-section" aria-labelledby="soft-skills-title">
+      <div class="skills-section-heading">
+        <div>
+          <span class="skills-kicker">02 <i>//</i> HOW I WORK</span>
+          <h2 id="soft-skills-title">People skills, built through teamwork</h2>
+        </div>
+        <p>Ways of working shaped by internships and collaborative projects.</p>
+      </div>
+      <div class="skills-soft-grid">
+        <article *ngFor="let skill of softSkills; let index = index" class="skills-soft-card">
+          <div class="skills-soft-icon"><span class="material-symbols-outlined">{{ skill.icon }}</span></div>
+          <div class="skills-soft-copy">
+            <span class="skills-soft-index">0{{ index + 1 }}</span>
+            <h3>{{ skill.title }}</h3>
+            <p>{{ skill.description }}</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills-lower-grid">
+      <article class="skills-learning-panel">
+        <div class="skills-section-heading compact">
+          <div>
+            <span class="skills-kicker">03 <i>//</i> IN PROGRESS</span>
+            <h2>Currently exploring</h2>
+          </div>
+          <span class="skills-learning-pulse" aria-label="Currently learning"></span>
+        </div>
+        <p class="skills-learning-intro">My current focus is AI Engineering and building LLM-powered applications.</p>
+        <div class="skills-learning-grid">
+          <article *ngFor="let area of learningAreas" class="skills-learning-card" [ngClass]="area.className">
+            <span class="skills-learning-mark">{{ area.mark }}</span>
+            <h3>{{ area.title }}</h3>
+            <p>{{ area.description }}</p>
+            <span class="skills-learning-tags">{{ area.tags }}</span>
+          </article>
+        </div>
+      </article>
+    </section>
+
+    <section class="skills-project-cta">
+      <div class="skills-cta-mark"><span class="material-symbols-outlined">terminal</span></div>
+      <div class="skills-cta-copy">
+        <span class="skills-kicker">NEXT: SEE IT IN ACTION</span>
+        <h2>Curious how these skills come together?</h2>
+      </div>
+      <a routerLink="/projects" class="skills-cta-link">
+        Explore projects <span class="material-symbols-outlined">arrow_forward</span>
+      </a>
+    </section>
+  </div>
+</main>

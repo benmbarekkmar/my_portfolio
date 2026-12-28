@@ -1,0 +1,150 @@
+<main class="project-details-page nextgenhr-page min-h-screen bg-surface pt-20">
+  <div class="relative mx-auto w-full max-w-7xl overflow-hidden px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+    <div class="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-primary-container/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-secondary-container/10 blur-3xl"></div>
+
+    <nav class="relative z-10 mb-8 flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant" aria-label="Breadcrumb">
+      <a class="inline-flex items-center gap-2 transition hover:text-secondary" routerLink="/projects">
+        <span class="material-symbols-outlined text-base">folder_open</span>Back to Projects
+      </a>
+      <span class="text-outline">/</span><span class="text-on-surface">NextGenHR</span>
+    </nav>
+
+    <section class="relative z-10 grid items-center gap-8 pb-14 lg:grid-cols-2 lg:gap-12 lg:pb-20">
+      <div>
+        <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-secondary/15 bg-secondary/5 px-3 py-1.5 font-label-sm text-label-sm uppercase tracking-widest text-secondary">
+          <span class="h-1.5 w-1.5 rounded-full bg-secondary"></span>Desktop application · Team project
+        </div>
+        <h1 class="font-display text-display-mobile leading-tight text-on-surface sm:text-display">NextGenHR: Human Resources Management App</h1>
+        <p class="mt-5 max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+          A team project built during my Integration Project course: a complete solution for managing HR inside a company.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-2">
+          <span class="info-chip"><b>Type:</b> Desktop Application</span>
+          <span class="info-chip"><b>Context:</b> Integration Project</span>
+          <span class="info-chip"><b>Team:</b> Team Project</span>
+          <span class="info-chip"><b>Version control:</b> Git</span>
+        </div>
+      </div>
+      <div class="hr-hero-visual">
+        <div class="hr-hero-heading"><span class="material-symbols-outlined">hub</span><span>PEOPLE · WORK · GROWTH</span></div>
+        <div class="hr-hero-bento" aria-label="Abstract human resources icon constellation">
+          <div class="hr-bento-tile tile-people"><span class="material-symbols-outlined">groups</span><b>People</b></div>
+          <div class="hr-bento-tile tile-calendar"><span class="material-symbols-outlined">calendar_month</span><b>Time</b></div>
+          <div class="hr-bento-tile tile-contract"><span class="material-symbols-outlined">contract</span><b>Contracts</b></div>
+          <div class="hr-bento-tile tile-growth"><span class="material-symbols-outlined">school</span><b>Learning</b></div>
+          <div class="hr-bento-tile tile-meeting"><span class="material-symbols-outlined">video_call</span><b>Meetings</b></div>
+          <div class="hr-bento-tile tile-office"><span class="material-symbols-outlined">apartment</span><b>Offices</b></div>
+          <div class="hr-bento-tile tile-work"><span class="material-symbols-outlined">work</span><b>Careers</b></div>
+          <div class="hr-bento-tile tile-remote"><span class="material-symbols-outlined">laptop_mac</span><b>Remote</b></div>
+          <div class="hr-bento-tile tile-check"><span class="material-symbols-outlined">fact_check</span><b>Progress</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14 rounded-2xl border border-white/5 bg-surface-container-low/75 p-6 shadow-xl backdrop-blur-xl sm:p-8">
+      <div class="section-kicker">01 // OVERVIEW</div>
+      <h2 class="section-title">Human resources in one place</h2>
+      <p class="max-w-4xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+        A complete HR management solution that lets a company manage employees, leaves, contracts, trainings, meetings, offices, job applications, remote work and tests from a single application.
+      </p>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">02 // KEY FEATURES &amp; MODULES</div><h2 class="section-title">Nine HR modules</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let feature of features" class="hr-feature-card">
+          <div class="mb-4 flex items-center gap-3">
+            <span class="hr-feature-icon material-symbols-outlined">{{ feature.icon }}</span>
+            <h3 class="card-title">{{ feature.title }}</h3>
+          </div>
+          <ul class="hr-feature-bullets">
+            <li *ngFor="let bullet of feature.bullets"><span></span>{{ bullet }}</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">03 // TECH STACK</div><h2 class="section-title">Application technologies</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="hr-stack-card"><span class="material-symbols-outlined">memory</span><h3>Backend</h3><p><strong>Java</strong> · <strong>JDBC</strong><br />Database connectivity</p></article>
+        <article class="hr-stack-card"><span class="material-symbols-outlined">database</span><h3>Database</h3><p><strong>MySQL</strong><br />Relational data storage</p></article>
+        <article class="hr-stack-card"><span class="material-symbols-outlined">desktop_windows</span><h3>Frontend</h3><p><strong>JavaFX</strong><br />or command-line interface</p></article>
+        <article class="hr-stack-card"><span class="material-symbols-outlined">build</span><h3>Tools</h3><p><strong>Maven</strong> · dependency management<br /><strong>Git</strong> · version control</p></article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6">
+        <div class="section-kicker">04 // DATABASE STRUCTURE</div>
+        <h2 class="section-title">Database: gestion_ressources_humaines</h2>
+      </div>
+      <div class="hr-database-panel">
+        <div class="hr-db-relations">
+          <article *ngFor="let relation of databaseRelations" class="db-relation-cluster">
+            <div class="db-node db-root"><span class="material-symbols-outlined">table_chart</span><b>{{ relation.root }}</b></div>
+            <div class="db-connector" aria-hidden="true"><i></i></div>
+            <div class="db-related-tables">
+              <div *ngFor="let table of relation.related" class="db-node db-child"><span class="material-symbols-outlined">table_rows</span><b>{{ table }}</b></div>
+            </div>
+          </article>
+        </div>
+        <div class="db-independent">
+          <span class="db-independent-label">OTHER TABLES</span>
+          <div class="db-independent-nodes">
+            <div *ngFor="let table of standaloneTables" class="db-node db-independent-node"><span class="material-symbols-outlined">table_rows</span><b>{{ table }}</b></div>
+          </div>
+        </div>
+        <p class="mt-6 text-center font-body-sm text-body-sm text-on-surface-variant">Relational MySQL database with 12 tables.</p>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">05 // TEAM</div><h2 class="section-title">A collaborative integration project</h2></div>
+      <article class="glass-card">
+        <div class="flex flex-col gap-6">
+          <div>
+            <div class="mb-3 font-label-sm text-label-sm uppercase tracking-wider text-outline">Team members</div>
+            <ul class="flex flex-wrap gap-2">
+              <li *ngFor="let member of teamMembers" class="inline-flex items-center gap-2 rounded-full border border-secondary/10 bg-surface-container-high/60 px-3 py-2 font-code-sm text-code-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-base text-secondary">person</span>
+                {{ member.name }}
+                <span *ngIf="member.isCurrentUser" class="rounded-full bg-secondary/10 px-2 py-0.5 font-label-sm text-label-sm text-secondary">Me</span>
+              </li>
+            </ul>
+          </div>
+          <div class="flex flex-wrap gap-2 border-t border-white/5 pt-5">
+            <span class="stat-chip">9 HR Modules</span>
+            <span class="stat-chip">12 Database Tables</span>
+            <span class="stat-chip">Team Project</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">06 // WHAT I LEARNED</div><h2 class="section-title">Skills developed through the project</h2></div>
+      <div class="glass-card">
+        <ul class="learning-list">
+          <li><span class="material-symbols-outlined">check_circle</span>Building a complete Java application with JDBC and MySQL</li>
+          <li><span class="material-symbols-outlined">check_circle</span>Designing a relational database for a real business domain</li>
+          <li><span class="material-symbols-outlined">check_circle</span>Working in a team with Git and Maven</li>
+          <li><span class="material-symbols-outlined">check_circle</span>Structuring a large application into clear modules</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="relative z-10 flex flex-col gap-5 border-t border-white/5 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-secondary/30 hover:text-secondary" routerLink="/projects">
+        <span class="material-symbols-outlined text-lg">arrow_back</span>Back to Projects
+      </a>
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-secondary/30 hover:text-secondary" routerLink="/projects/nextgenhr-symfony">
+        Next Project<span class="material-symbols-outlined text-lg">arrow_forward</span>
+      </a>
+      <div class="flex flex-wrap justify-center gap-2 sm:justify-end">
+        <span *ngFor="let technology of technologies" class="project-tech">{{ technology }}</span>
+      </div>
+    </section>
+  </div>
+</main>

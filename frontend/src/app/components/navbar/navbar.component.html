@@ -1,0 +1,30 @@
+<header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-2xl shadow-[0_1px_8px_rgba(0,0,0,0.35)]">
+  <div class="h-20 max-w-7xl mx-auto px-gutter flex items-center justify-between gap-space-md">
+    <a class="flex flex-col shrink-0 group" routerLink="/">
+      <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">KMAR BEN MBAREK</span>
+      <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">SOFTWARE ENGINEER</span>
+    </a>
+    <nav class="hidden xl:flex items-center gap-space-xs bg-surface-container/60 p-space-xs rounded-full backdrop-blur-md">
+      <a class="px-space-md py-space-xs rounded-full transition-colors uppercase" routerLink="/" routerLinkActive="bg-surface-container-high text-primary font-bold" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">Home</a>
+      <a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/40 transition-colors uppercase" routerLink="/about" routerLinkActive="bg-surface-container-high text-primary font-bold" ariaCurrentWhenActive="page">About</a>
+      <a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/40 transition-colors uppercase" routerLink="/skills" routerLinkActive="bg-surface-container-high text-primary font-bold" ariaCurrentWhenActive="page">Skills</a>
+      <a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/40 transition-colors uppercase" routerLink="/projects" routerLinkActive="bg-surface-container-high text-primary font-bold" ariaCurrentWhenActive="page">Projects</a>
+      <a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/40 transition-colors uppercase" routerLink="/experience" routerLinkActive="bg-surface-container-high text-primary font-bold" ariaCurrentWhenActive="page">Experience</a>
+    </nav>
+    <div class="flex items-center gap-space-sm sm:gap-space-md shrink-0">
+      <a class="relative hidden sm:inline-flex items-center justify-center px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-primary bg-primary-container hover:bg-primary transition-all shadow-[0_0_20px_rgba(128,131,255,0.45)] hover:shadow-[0_0_28px_rgba(192,193,255,0.65)] uppercase font-semibold" href="/files/CV_Ben_Mbarek_Kmar.pdf" download="CV_Ben_Mbarek_Kmar.pdf">
+        <span class="material-symbols-outlined text-[18px] mr-space-xs">terminal</span>Download CV
+      </a>
+      <button class="xl:hidden w-9 h-9 rounded-full border border-white/10 bg-surface-container flex items-center justify-center text-on-surface" type="button" aria-label="Open navigation menu" [attr.aria-expanded]="isMenuOpen" (click)="toggleMenu()"><span class="material-symbols-outlined">{{ isMenuOpen ? 'close' : 'menu' }}</span></button>
+    </div>
+  </div>
+  <nav *ngIf="isMenuOpen" class="xl:hidden border-t border-white/5 bg-surface-container-lowest/95 px-4 py-3 backdrop-blur-2xl" aria-label="Mobile navigation">
+    <div class="mx-auto flex max-w-7xl flex-col gap-1">
+      <a class="rounded-lg px-4 py-3 font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface" routerLink="/" (click)="closeMenu()">Home</a>
+      <a class="rounded-lg px-4 py-3 font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface" routerLink="/about" (click)="closeMenu()">About</a>
+      <a class="rounded-lg px-4 py-3 font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface" routerLink="/skills" (click)="closeMenu()">Skills</a>
+      <a class="rounded-lg px-4 py-3 font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface" routerLink="/projects" (click)="closeMenu()">Projects</a>
+      <a class="rounded-lg px-4 py-3 font-label-md text-label-md uppercase text-on-surface-variant hover:bg-surface-container hover:text-on-surface" routerLink="/experience" (click)="closeMenu()">Experience</a>
+    </div>
+  </nav>
+</header>

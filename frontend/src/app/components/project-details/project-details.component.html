@@ -1,0 +1,145 @@
+<main class="project-details-page min-h-screen bg-surface pt-20">
+  <div class="relative mx-auto w-full max-w-7xl overflow-hidden px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+    <div class="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-primary-container/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute right-0 top-1/4 h-96 w-96 rounded-full bg-secondary-container/10 blur-3xl"></div>
+
+    <nav class="relative z-10 mb-8 flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant" aria-label="Breadcrumb">
+      <a class="inline-flex items-center gap-2 transition hover:text-secondary" routerLink="/projects">
+        <span class="material-symbols-outlined text-base">folder_open</span>Back to Projects
+      </a>
+      <span class="text-outline">/</span><span class="text-on-surface">Comunik</span>
+    </nav>
+
+    <section class="relative z-10 grid items-center gap-8 pb-14 lg:grid-cols-2 lg:gap-12 lg:pb-20">
+      <div>
+        <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-secondary/15 bg-secondary/5 px-3 py-1.5 font-label-sm text-label-sm uppercase tracking-widest text-secondary">
+          <span class="h-1.5 w-1.5 rounded-full bg-secondary"></span>Mobile application · Comunik
+        </div>
+        <h1 class="font-display text-display-mobile leading-tight text-on-surface sm:text-display">Comunik: Project &amp; Task Management App</h1>
+        <p class="mt-5 max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+          Bachelor's final year project (PFE) completed during my end-of-year internship at Comunik.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-2">
+          <span class="info-chip"><b>Duration:</b> Feb — Jun 2024</span>
+          <span class="info-chip"><b>Type:</b> Mobile Application</span>
+          <span class="info-chip"><b>Context:</b> Final Year Internship</span>
+          <span class="info-chip"><b>Methodology:</b> Agile / Scrum</span>
+        </div>
+      </div>
+
+      <div class="hero-devices relative rounded-2xl border border-white/5 bg-surface-container-low/70 px-4 py-8 shadow-2xl backdrop-blur-xl" aria-label="Comunik app screenshots">
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/10"></div>
+        <div *ngFor="let screen of heroScreens; let i = index" class="hero-device device-frame" [class.device-raised]="i === 1">
+          <img class="hero-phone-screenshot" [src]="screen.image" [alt]="'Comunik ' + screen.name + ' app screen'" />
+        </div>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14 rounded-2xl border border-white/5 bg-surface-container-low/75 p-6 shadow-xl backdrop-blur-xl sm:p-8">
+      <div class="section-kicker">01 // OVERVIEW</div><h2 class="section-title">A clearer way to follow the work</h2>
+      <p class="max-w-4xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">A mobile application dedicated to project management that helps teams plan and follow their activities, tickets and offers, with an intuitive interface, reminders and real-time notifications.</p>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">02 // PROBLEM &amp; SOLUTION</div><h2 class="section-title">From scattered updates to a shared workspace</h2></div>
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="glass-card"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-tertiary/10 text-tertiary"><span class="material-symbols-outlined">report_problem</span></div><h3 class="card-title">The problem</h3><p class="card-copy">Teams needed a simple, centralized tool to track projects and activities, and to receive reminders and updates without losing time.</p></article>
+        <article class="glass-card"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-secondary/10 text-secondary"><span class="material-symbols-outlined">lightbulb</span></div><h3 class="card-title">The solution</h3><p class="card-copy">A mobile app with an intuitive interface, four management modules, notifications and data synchronization between the app and the server.</p></article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">03 // KEY FEATURES</div><h2 class="section-title">Built around everyday team workflows</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article *ngFor="let feature of features" class="feature-card group"><span class="material-symbols-outlined feature-icon">{{ feature.icon }}</span><div><h3 class="card-title">{{ feature.title }}</h3><p class="mt-1 font-body-sm text-body-sm leading-relaxed text-on-surface-variant">{{ feature.description }}</p></div></article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">04 // MODULES</div><h2 class="section-title">Four core management modules</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article *ngFor="let module of modules" class="module-card"><span class="material-symbols-outlined module-icon">{{ module.icon }}</span><h3 class="card-title mt-4">{{ module.name }}</h3><p class="mt-1 font-body-sm text-body-sm text-on-surface-variant">Create, plan and follow</p><div class="mt-4 flex flex-wrap gap-1.5"><span class="mini-tag">CRUD</span><span class="mini-tag">Comments</span><span class="mini-tag">Dashboard</span></div></article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">05 // ARCHITECTURE</div><h2 class="section-title">A mobile client and REST API</h2></div>
+      <div class="architecture-panel">
+        <div class="architecture-flow">
+          <article class="architecture-node"><span class="material-symbols-outlined text-secondary">phone_iphone</span><b>Flutter Mobile App</b><small>Flutter · Dart</small></article>
+          <div class="architecture-connector"><span>↔</span><b>REST API</b></div>
+          <article class="architecture-node"><span class="material-symbols-outlined text-primary">dns</span><b>Laravel Backend</b><small>MVC: Model · Controller · View</small></article>
+          <div class="architecture-connector"><span>↔</span></div>
+          <article class="architecture-node"><span class="material-symbols-outlined text-tertiary">database</span><b>MongoDB Database</b><small>Document storage</small></article>
+        </div>
+        <p class="mt-6 text-center font-body-sm text-body-sm text-on-surface-variant">Mobile client communicating with a Laravel MVC backend, storing data in MongoDB.</p>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">06 // TECHNOLOGY CHOICES</div><h2 class="section-title">Why these technologies</h2></div>
+      <div class="grid gap-4 md:grid-cols-3">
+        <article class="glass-card tech-card"><span class="tech-orb text-secondary">FL</span><h3 class="card-title mt-4">Flutter / Dart</h3><p class="card-copy">Cross-platform support, high performance, simple syntax and an active community.</p></article>
+        <article class="glass-card tech-card"><span class="tech-orb text-tertiary">DB</span><h3 class="card-title mt-4">MongoDB</h3><p class="card-copy">Flexible JSON-document model, good for semi-structured data, with horizontal scalability.</p></article>
+        <article class="glass-card tech-card"><span class="tech-orb text-primary">MVC</span><h3 class="card-title mt-4">Laravel (MVC)</h3><p class="card-copy">Clean and structured backend architecture.</p></article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">07 // MY ROLE &amp; PROCESS</div><h2 class="section-title">From needs analysis to testing</h2></div>
+      <div class="grid gap-5 lg:grid-cols-[0.8fr_1.2fr]">
+        <article class="glass-card flex flex-col justify-between">
+          <div>
+            <div class="mb-3 font-label-sm text-label-sm uppercase tracking-wider text-outline">My role</div>
+            <h3 class="font-headline-md text-headline-md text-on-surface">Mobile Developer</h3>
+            <p class="mt-2 font-body-md text-body-md text-secondary">(end-of-year internship)</p>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-2">
+            <span class="stat-chip">34 User Stories</span><span class="stat-chip">4 Core Modules</span><span class="stat-chip">Agile / Scrum</span>
+          </div>
+          <div class="mt-6 border-t border-white/5 pt-5">
+            <div class="mb-3 font-label-sm text-label-sm uppercase tracking-wider text-outline">Project team</div>
+            <ul class="flex flex-wrap gap-2">
+              <li *ngFor="let member of teamMembers" class="inline-flex items-center gap-2 rounded-full border border-secondary/15 bg-surface-container-high/60 px-3 py-2 font-code-sm text-code-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-base text-secondary">person</span>{{ member }}
+                <span *ngIf="member === 'Kmar Ben Mbarek'" class="rounded-full bg-secondary/10 px-2 py-0.5 font-label-sm text-label-sm text-secondary">Me</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="glass-card"><div class="mb-5 font-label-sm text-label-sm uppercase tracking-wider text-outline">Process timeline</div><ol class="process-list"><li><span>01</span><b>Needs analysis</b></li><li><span>02</span><b>Product backlog · 34 user stories</b></li><li><span>03</span><b>Technology choices</b></li><li><span>04</span><b>Sprints · Agile / Scrum</b></li><li><span>05</span><b>Development &amp; testing</b></li></ol></article>
+      </div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6"><div class="section-kicker">08 // WHAT I LEARNED</div><h2 class="section-title">Experience gained along the way</h2></div>
+      <div class="glass-card"><ul class="learning-list">
+        <li><span class="material-symbols-outlined">check_circle</span>Building a complete mobile app with Flutter</li>
+        <li><span class="material-symbols-outlined">check_circle</span>Structuring requirements as user stories and a product backlog</li>
+        <li><span class="material-symbols-outlined">check_circle</span>Designing notifications and real-time data sync</li>
+        <li><span class="material-symbols-outlined">check_circle</span>Working in a team with Agile methodology</li>
+      </ul></div>
+    </section>
+
+    <section class="relative z-10 mb-14">
+      <div class="mb-6 flex items-end justify-between gap-4">
+        <div><div class="section-kicker">09 // SCREENSHOTS GALLERY</div><h2 class="section-title">App screens</h2><p class="font-body-sm text-body-sm text-on-surface-variant">Privacy-redacted captures from the Comunik application.</p></div>
+        <div class="flex shrink-0 gap-2"><button class="gallery-button" aria-label="Scroll gallery left" (click)="scrollGallery(-1)" type="button"><span class="material-symbols-outlined">arrow_back</span></button><button class="gallery-button" aria-label="Scroll gallery right" (click)="scrollGallery(1)" type="button"><span class="material-symbols-outlined">arrow_forward</span></button></div>
+      </div>
+      <div #galleryTrack class="gallery-track">
+        <article *ngFor="let screen of galleryScreens" class="gallery-item">
+          <div class="gallery-phone device-frame">
+            <img class="gallery-screenshot" [src]="screen.image" [alt]="'Comunik ' + screen.name + ' app screen'" loading="lazy" decoding="async" />
+          </div>
+          <h3 class="mt-3 text-center font-label-md text-label-md text-on-surface-variant">{{ screen.name }}</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="relative z-10 flex flex-col gap-5 border-t border-white/5 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-secondary/30 hover:text-secondary" routerLink="/projects"><span class="material-symbols-outlined text-lg">arrow_back</span>Back to Projects</a>
+      <a class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-surface-container-low px-5 py-3 font-label-md text-label-md uppercase tracking-wider text-on-surface transition hover:border-secondary/30 hover:text-secondary" routerLink="/projects/nextgenhr">Next Project<span class="material-symbols-outlined text-lg">arrow_forward</span></a>
+      <div class="flex flex-wrap justify-center gap-2 sm:justify-end"><span *ngFor="let technology of technologies" class="project-tech">{{ technology }}</span></div>
+    </section>
+  </div>
+</main>

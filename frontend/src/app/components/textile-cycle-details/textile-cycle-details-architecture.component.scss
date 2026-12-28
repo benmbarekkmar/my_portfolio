@@ -1,0 +1,27 @@
+.textile-architecture { padding: clamp(1rem,3vw,2rem); }
+.textile-architecture-flow { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1.3fr) auto minmax(0,1fr); align-items: center; gap: .65rem; }
+.textile-architecture-node { display: flex; min-width: 0; min-height: 7.5rem; flex-direction: column; align-items: center; justify-content: center; gap: .55rem; border: 1px solid rgba(93,230,255,.16); border-radius: .9rem; background: linear-gradient(145deg,rgba(34,38,52,.94),rgba(16,19,29,.96)); padding: .8rem .55rem; text-align: center; box-shadow: 0 0 20px rgba(93,230,255,.04); }
+.textile-architecture-node>.material-symbols-outlined { color: #5de6ff; font-size: 1.6rem; filter: drop-shadow(0 0 8px rgba(93,230,255,.35)); }
+.textile-architecture-node b { color: #e4e6f3; font: 600 .8rem/1.35 "Space Grotesk",sans-serif; }
+.textile-architecture-node small { color: #adb5ca; font: 400 .61rem/1.5 "JetBrains Mono",monospace; }
+.textile-app-node { border-color: rgba(192,193,255,.28); background: linear-gradient(145deg,rgba(128,131,255,.12),rgba(16,19,29,.96)); }
+.textile-architecture-connector { color: #5de6ff; font-size: 1.7rem; line-height: 1; text-shadow: 0 0 12px rgba(93,230,255,.55); }
+.textile-ai-branch { position: relative; display: flex; justify-content: center; margin: 2rem auto 0; padding-top: 1rem; }
+.textile-ai-line { position: absolute; top: -1.6rem; left: 50%; height: 2.6rem; border-left: 1px solid rgba(93,230,255,.48); box-shadow: 0 0 9px rgba(93,230,255,.38); }
+.textile-ai-arrow { position: absolute; top: -.68rem; left: calc(50% - .45rem); color: #5de6ff; text-shadow: 0 0 10px rgba(93,230,255,.55); }
+.textile-ai-node { width: min(100%,15rem); min-height: 5.5rem; }
+@media (min-width: 640px) {
+  .textile-hero-visual { min-height: 22rem; padding: 1.3rem; }
+  .textile-hero-workshops { width: 43%; }
+}
+@media (max-width: 767px) {
+  .textile-architecture-flow { grid-template-columns: 1fr; }
+  .textile-architecture-node { min-height: 6.5rem; }
+  .textile-architecture-connector { justify-self: center; transform: rotate(90deg); }
+  .textile-ai-branch { margin-top: 1rem; padding-top: 0; }
+  .textile-ai-line,.textile-ai-arrow { display: none; }
+}
+@media (max-width: 639px) {
+  .textile-hero-visual { min-height: 18rem; padding: .75rem; }
+  .textile-hero-workshops { bottom: 1rem; }
+}
